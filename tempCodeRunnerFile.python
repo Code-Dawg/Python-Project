@@ -1,0 +1,15 @@
+
+def access(func):
+    def wapper(name):
+        if name == "darshan":
+            return func(name)
+        else:
+            print(f"{name} you cannt logged")
+        return wapper
+
+@access
+def login(name):
+    return f"{name} you are logged"
+
+login("darshan")
+    
